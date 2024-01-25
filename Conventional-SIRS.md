@@ -1,4 +1,4 @@
-# Stimulus-Induced Rotary Saturation (SIRS)
+## Stimulus-Induced Rotary Saturation (SIRS)
 
 The conventional SIRS pulse sequence is formed by a $90_{x}$ hard pulse, followed by a spin-lock ($SL_y$) pulse with a spin-lock duration (TSL), then another $90_{-x}$ hard pulse to bring back the magnetization vector. The preparation SL sequence finish with a gradient crusher, and followed by an EPI sequence as shown in figure below. 
 
