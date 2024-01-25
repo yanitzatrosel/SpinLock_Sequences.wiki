@@ -8,3 +8,7 @@ A simulation for the magnetization vector during the SL sequence is shown below.
 
 ![3DmagnetSL](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/27ea525f-2c48-4ef4-b9ed-72d0f277cd95)
 **Figure. Evolution of the magnetization vector during the spin-lock (SL) pulse. The magnetization precess around the x-axis.**
+
+## SIRS in literature
+
+* In 2003, Charagundla and coauthors compared two SL sequences to measure $T_{1\rho}$ imaging for tissues like organs, cartilages, muscles, neck neoplasm and brain. They used a conventional SIRS sequence as shown in this section. Additionally, they proposed another sequence to correct artifacts with a self-compensating SL pulse, which alternate the phase from y to -y halfway the SL time. However, this second sequence used adiabatic 90° pulses instead of the hard pulses. They found better results on the phantom with the adiabatic self-compensating spin-lock sequence. 
