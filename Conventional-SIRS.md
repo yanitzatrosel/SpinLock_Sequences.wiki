@@ -14,9 +14,13 @@ A simulation for the magnetization vector during the SL sequence is shown below.
 * In 2003, Charagundla and coauthors compared two SL sequences to measure $T_{1\rho}$ imaging for tissues like organs, cartilages, muscles, neck neoplasm and brain. They used a conventional SIRS sequence as shown in this section. Additionally, they proposed another sequence to correct artifacts with a self-compensating SL pulse, which alternate the phase from y to -y halfway the SL time: $90_x-SL_{y/2}-SL_{-y/2}-90_{-x}$. However, this second sequence used adiabatic 90° pulses instead of the hard pulses. They found better results on the phantom with the adiabatic self-compensating spin-lock sequence. The SL pulse is rectangular.
 * Following Charangundla and coauthors research, Witschey _et al_ (2007) proposed four difference versions of the spin-lock sequence. Their idea was to remove the artifacts from B0 and B1 field inhomogeneities. The pulse sequences they used were:
 	> * Conventional SL sequence: $90_x-SL_y-90_{-x}$. This pulse sequence is sensitive to variations of the fields $B_0$ and $B_1$.
+
 	> * B1 insensitive SL: $90_x-SL_{y/2}-SL_{-y/2}-90_{-x}$. Introduced by Charagundla et al. The self-compensating SL flip remove the signal dependence on B1.
+
 	> *B0 insensitive SL: $90_x-SL_{y/2}-180_y-SL_{-y/2}-90_{-x}$.
+
 	> *B0 and B1 insensitive SL: $90_x-SL_{y/2}-180_{-y}-SL_{-y/2}-90_x$, where the final 90 degree pulse position the final magnetization along $-z$ instead of $+z$ axis. 
+
 They described mathematically the magnetization for each sequence case. The SL pulse is rectangular. They measured each sequence with a phantom at different RF field strength. They also measured brain image at 3T, however it was not measured for direct brain activation. The best results were using $B_0$ and $B_1$ insensitive.
 * In 2008, Witzel _et al_ proposed the Stimulus-Induced Rotary Saturation (SIRS) to measure directly neuronal currents. The MRI pulse sequence for the SL goes $90_x-SL_y-90_{-x}$. The SL pulse is rectangular. The method can be used in standards high-field MR instrumentation. Results are based on Bloch equation simulation, phantom experiment, and human brain scan using the SL sequence, however it was not tested in brain activation.
 * Halpern-Manners _et al_ tested different SL sequences in 2010. They used the conventional SIRS $90_x-SL_y-90_{-x}$ sequence, during the SL. They also used a ramped SL with an increasing resonant power (from 70% to 130%). And finally, they also tested a phase-modulated SL $90_x-SL_{y/2}-180_y-SL_{-y/2}-90_{-x}$. Their experiments are done on phantom. They found that the ramped and phase modulated SL enhanced the sensitivity of the experiment. 
