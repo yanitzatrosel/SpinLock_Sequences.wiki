@@ -30,3 +30,4 @@ A simulation for the magnetization vector during the SL sequence is shown below.
 
 ![1Localizer](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/f21c33d1-0a2e-48a4-8024-ae6ccb1e496a)
 
+![Localizer-Jan17-S4-7T](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/7beb8984-8adb-4d27-8bf1-e5d22c175b27)
