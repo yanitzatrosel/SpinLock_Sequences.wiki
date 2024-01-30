@@ -25,3 +25,8 @@ A simulation for the magnetization vector during the SL sequence is shown below.
 
 * In 2008, Witzel _et al_ proposed the Stimulus-Induced Rotary Saturation (SIRS) to measure directly neuronal currents. The MRI pulse sequence for the SL goes $90_x-SL_y-90_{-x}$. The SL pulse is rectangular. The method can be used in standards high-field MR instrumentation. Results are based on Bloch equation simulation, phantom experiment, and human brain scan using the SL sequence, however it was not tested in brain activation.
 * Halpern-Manners _et al_ tested different SL sequences in 2010. They used the conventional SIRS $90_x-SL_y-90_{-x}$ sequence, during the SL. They also used a ramped SL with an increasing resonant power (from 70% to 130%). And finally, they also tested a phase-modulated SL $90_x-SL_{y/2}-180_y-SL_{-y/2}-90_{-x}$. Their experiments are done on phantom. They found that the ramped and phase modulated SL enhanced the sensitivity of the experiment. 
+
+## 2D images taken with Bruker 7T and Water Phantom
+
+![1Localizer](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/f21c33d1-0a2e-48a4-8024-ae6ccb1e496a)
+
