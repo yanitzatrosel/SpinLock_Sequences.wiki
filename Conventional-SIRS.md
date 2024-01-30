@@ -2,6 +2,11 @@
 
 The conventional SIRS pulse sequence is formed by a $90_{x}$ hard pulse, followed by a spin-lock ($SL_y$) pulse with a spin-lock duration (TSL), then another $90_{-x}$ hard pulse to bring back the magnetization vector. The preparation SL sequence finish with a gradient crusher, and followed by an EPI sequence as shown in figure below. 
 
+1. The sample is allowed to come to an equillibium with a delay (d1: 1-5*T1).
+1. A $90^\circ$ hard pulse is applied in x direction, which will nutate the resulting magnetization in y (xy-plane).
+1. A phase-shifted spin-lock pulse is applied in y direction. TSL corresponds to the duration time for the SL pulse. TSL depends on the T2 value for the tissue of interest.
+1. A second $90^\circ$ hard pulse is applied in -x direction, which nutate the magnetization in a complex position.
+
 ![SIRS-PulseSequence1](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/35084654-48d8-43c2-ac85-dad354d825f6)
 
 A simulation for the magnetization vector during the SL sequence is shown below. 
