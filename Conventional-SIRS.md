@@ -28,6 +28,23 @@ A simulation for the magnetization vector during the SL sequence is shown below.
 
 ## 2D images taken with Bruker 7T and Water Phantom
 
+### Localizer
+
 ![1Localizer](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/f21c33d1-0a2e-48a4-8024-ae6ccb1e496a)
 
 ![Localizer-Jan17-S4-7T](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/7beb8984-8adb-4d27-8bf1-e5d22c175b27)
+
+
+### T2 Rare experiment
+
+![2-T2RARE](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/986a8c64-8df5-427e-8ed2-9af0dcc38003)
+
+
+### SIRS measured with TSL at 200 ms
+
+![4-SIRS](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/aecfa0d6-eb77-471f-ad68-a1e7417e638b)
+
+![4-SIRS(2)-tsl200](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/cd6307e0-4967-4de4-9a05-86182ec5796d)
+
+
+
