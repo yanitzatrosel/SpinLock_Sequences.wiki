@@ -6,7 +6,7 @@ The adiabatic Stimulus-Induced Rotary Saturation (SIRS) pulse sequence is formed
 
 ## Source Bruker code
 
-For the source Bruker code click [here](ytSIRS_EPI_6.0.1.PvUserSrcMethod). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz and 0.2 seconds. 
+For the source Bruker code click [here](ytSIRS_Adiab40Hz_6.0.1.PvUserSrcMethod). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz and 0.2 seconds. 
 
 To change the spin-lock frequency, calculate the flip angle for the SL pulse using the equation:
 
