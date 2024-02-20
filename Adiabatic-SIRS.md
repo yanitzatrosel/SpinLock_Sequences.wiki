@@ -4,6 +4,18 @@ The adiabatic Stimulus-Induced Rotary Saturation (SIRS) pulse sequence is formed
 
 ![SIRSAdiab-PulseSequence](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/afb26e38-b404-4952-98c4-07838dd1fcdc)
 
+## Source Bruker code
+
+For the source Bruker code click [here](ytSIRS_EPI_6.0.1.PvUserSrcMethod). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz and 0.2 seconds. 
+
+To change the spin-lock frequency, calculate the flip angle for the SL pulse using the equation:
+
+$$ \theta = \gamma B_{SL} TSL = \omega_{SL} TSL $$
+
+for $\omega_{SL} = 40 Hz$ and $TSL = 0.2 s$, the flip angle is $8^{\circ}$.
+
+The SIRS pulse is written as: $90^\circ$ adiabatic pulse with 'calculated' shape- $5 ms$ delay- $40 Hz$ SL pulse with rectangular shape ($8^{\circ}$ flip angle)- $5 ms$ delay- $90^\circ$ adiabatic pulse with 'calculated' shape- delay ((SliceSpoilGradDur - riseTime)/1000.0)- gradient spoiler- EPI.
+
 
 ## Results measured with Bruker 7T in water phantom
 
