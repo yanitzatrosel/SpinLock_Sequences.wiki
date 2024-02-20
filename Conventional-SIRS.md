@@ -17,7 +17,7 @@ A simulation for the magnetization vector during the SL sequence is shown below.
 
 ## Source Bruker code
 
-For the source Bruker code click [here](ytSIRS_EPI_6.0.1.PvUserSrcMethod). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz. 
+For the source Bruker code click [here](ytSIRS_EPI_6.0.1.PvUserSrcMethod). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz and 0.2 seconds. 
 
 To change the spin-lock frequency, calculate the flip angle for the SL pulse using the equation:
 
@@ -25,7 +25,7 @@ $$ \theta = \gamma B_{SL} TSL = \omega_{SL} TSL $$
 
 for $\omega_{SL} = 40 Hz$ and $TSL = 0.2 s$, the flip angle is $8^{\circ}$.
 
-The SIRS pulse is written as: $90^\circ$ hard pulse with gaussian shape- $5 ms$ delay- $40 Hz$ SL pulse with rectangular shape ($8^{\circ}$ flip angle)- $5 ms$ delay- $90^\circ$ hard pulse with gaussian shape- delay ((SliceSpoilGradDur - riseTime)/1000.0)- gradient spoiler- EPI.
+The SIRS pulse is written as: $90^\circ$ hard pulse with 'calculated' shape- $5 ms$ delay- $40 Hz$ SL pulse with rectangular shape ($8^{\circ}$ flip angle)- $5 ms$ delay- $90^\circ$ hard pulse with 'calculated' shape- delay ((SliceSpoilGradDur - riseTime)/1000.0)- gradient spoiler- EPI.
 
 
 ## SIRS in literature
