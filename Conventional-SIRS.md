@@ -4,7 +4,7 @@ The conventional Stimulus-Induced Rotary Saturation (SIRS) pulse sequence is for
 
 1. The sample is allowed to come to an equillibium with a delay (d1: 1-5*T1).
 1. A $90^\circ$ hard pulse is applied in x direction, which will nutate the resulting magnetization in y (xy-plane).
-1. A phase-shifted spin-lock pulse is applied in y direction. TSL corresponds to the duration time for the SL pulse. TSL depends on the T2 value for the tissue of interest.
+1. A phase-shifted rectangular spin-lock pulse is applied in y direction. TSL corresponds to the duration time for the SL pulse. TSL depends on the T2 value for the tissue of interest.
 1. A second $90^\circ$ hard pulse is applied in -x direction, which nutate the magnetization in a complex position.
 
 ![SIRS-PulseSequence1](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/35084654-48d8-43c2-ac85-dad354d825f6)
@@ -13,6 +13,17 @@ A simulation for the magnetization vector during the SL sequence is shown below.
 
 ![3DmagnetSL](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/27ea525f-2c48-4ef4-b9ed-72d0f277cd95)
 **Figure. Evolution of the magnetization vector during the spin-lock (SL) pulse. The magnetization precess around the x-axis.**
+
+
+## Source Bruker code
+
+For the source Bruker code click [here](ytSIRS_EPI_6.0.1.PvUserSrcMethod). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz. 
+
+To change the spin-lock frequency, calculate the flip angle for the SL pulse using the equation:
+
+$$ \theta = \gamma B_{SL} TSL = \omega_{SL} TSL $$
+
+for $\omega_{SL} = 40 Hz$ and $TSL = 0.2 s$, the flip angle is $8^{\circ}$.
 
 ## SIRS in literature
 
