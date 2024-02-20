@@ -25,6 +25,10 @@ $$ \theta = \gamma B_{SL} TSL = \omega_{SL} TSL $$
 
 for $\omega_{SL} = 40 Hz$ and $TSL = 0.2 s$, the flip angle is $8^{\circ}$.
 
+The SIRS pulse is written as: $90^\circ$ hard pulse with gaussian shape- $5 ms$ delay- $40 Hz$ SL pulse with rectangular shape ($8^{\circ}$ flip angle)- $5 ms$ delay- $90^\circ$ hard pulse with gaussian shape- delay ((SliceSpoilGradDur - riseTime)/1000.0)- gradient spoiler- EPI.
+
+The SIRS preparation 
+
 ## SIRS in literature
 
 * In 2003, Charagundla and coauthors compared two SL sequences to measure $T_{1\rho}$ imaging for tissues like organs, cartilages, muscles, neck neoplasm and brain. They used a conventional SIRS sequence as shown in this section. Additionally, they proposed another sequence to correct artifacts with a self-compensating SL pulse, which alternate the phase from y to -y halfway the SL time: $90_x-SL_{y/2}-SL_{-y/2}-90_{-x}$. However, this second sequence used adiabatic 90° pulses instead of the hard pulses. They found better results on the phantom with the adiabatic self-compensating spin-lock sequence. The SL pulse is rectangular.
