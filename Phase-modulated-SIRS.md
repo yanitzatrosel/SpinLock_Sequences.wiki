@@ -29,5 +29,6 @@ The SIRS pulse is written as:
 1. gradient spoiler, 
 1. EPI.
 
+## 2D images taken with Bruker 7T (S4) and Water Phantom
 
 ### TSL 1 second
