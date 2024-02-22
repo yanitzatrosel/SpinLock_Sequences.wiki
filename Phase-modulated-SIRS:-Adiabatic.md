@@ -31,6 +31,12 @@ The SIRS pulse is written as:
 1. gradient spoiler, 
 1. EPI.
 
+## 2D images taken with Bruker 7T (S4) and Water Phantom
+
+### TSL 1 second
+
+![13-3-SIRSPhModAdiab40Hz](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/e3bdad1b-04f9-4677-8e12-1b42eb6d7587)
+
 
 # Version 2
 
@@ -64,4 +70,10 @@ The SIRS pulse is written as:
 1. delay ((SliceSpoilGradDur - riseTime)/1000.0),
 1. gradient spoiler, 
 1. EPI.
+
+## 2D images taken with Bruker 7T (S4) and Water Phantom
+
+### TSL 1 second
+
+![14-3-SIRSPhModAdiab40Hz-2](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/083e36f6-3290-49d8-b538-f66a689226a7)
 
