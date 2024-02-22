@@ -32,3 +32,6 @@ The SIRS pulse is written as:
 ## 2D images taken with Bruker 7T (S4) and Water Phantom
 
 ### TSL 1 second
+
+![12-3-SIRSPhMod40Hz](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/c14eebb0-4bf6-43c4-a221-ed239a9ee4fd)
+
