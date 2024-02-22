@@ -28,3 +28,6 @@ The SIRS pulse is written as:
 1. delay ((SliceSpoilGradDur - riseTime)/1000.0),
 1. gradient spoiler, 
 1. EPI.
+
+
+### TSL 1 second
