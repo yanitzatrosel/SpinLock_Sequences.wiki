@@ -50,13 +50,7 @@ The SIRS pulse is written as:
 * Halpern-Manners _et al_ tested different SL sequences in 2010. They used the conventional SIRS $90_x-SL_y-90_{-x}$ sequence, during the SL. They also used a ramped SL with an increasing resonant power (from 70% to 130%). And finally, they also tested a phase-modulated SL $90_x-SL_{y/2}-180_y-SL_{-y/2}-90_{-x}$. Their experiments are done on phantom. They found that the ramped and phase modulated SL enhanced the sensitivity of the experiment.
 *  
 
-## 2D images taken with Bruker 7T and Water Phantom
-
-### Localizer
-
-![1Localizer](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/f21c33d1-0a2e-48a4-8024-ae6ccb1e496a)
-
-![Localizer-Jan17-S4-7T](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/7beb8984-8adb-4d27-8bf1-e5d22c175b27)
+## 2D images taken with Bruker 7T (S4) and Water Phantom
 
 
 ### T2 Rare experiment
@@ -70,5 +64,5 @@ The SIRS pulse is written as:
 
 ![4-SIRS(2)-tsl200](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/cd6307e0-4967-4de4-9a05-86182ec5796d)
 
-
+### SIRS measured with TSL at 1 second
 
