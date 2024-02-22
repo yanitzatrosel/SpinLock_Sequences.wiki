@@ -39,3 +39,6 @@ The SIRS pulse is written as:
 ![9-SIRSAdib(2)-tsl300](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/dc264e54-b6a5-4519-aa79-e1bae6aaca80)
 
 ### TSL 1 second
+
+![11-3-SIRSAdiab40Hz](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/9f41c7cc-641e-439b-993f-a43fe0afd149)
+
