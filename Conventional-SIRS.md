@@ -28,7 +28,8 @@ for $\omega_{SL} = 40 Hz$ and $TSL = 0.2 s$, the flip angle is $8^{\circ}$.
 The SIRS pulse is written as: 
 
 1. $90^\circ$ hard pulse with 'calculated' shape. The calculated shape uses the 'conventional' Shiner Le Roux algorithm,
-1. 5 $ms$ delay- $40 Hz$ SL pulse with rectangular shape ($8^{\circ}$ flip angle),
+1. 5 $ms$ delay
+1. $40 Hz$ SL pulse with rectangular shape ($8^{\circ}$ flip angle),
 1. 5 $ms$ delay,
 1. $90^\circ$ hard pulse with 'calculated' shape,
 1. delay ((SliceSpoilGradDur - riseTime)/1000.0),
