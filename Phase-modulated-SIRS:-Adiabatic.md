@@ -1,8 +1,32 @@
-## Pulse sequence version 1
+# Version 1
+
+## Pulse sequence
 
 
 ![SIRS-PhMod-Adiab](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/fa717930-46e8-45d3-bf02-6880f75a014f)
 
+
+## Source Bruker code
+
+For the source Bruker code click [here](ytSIRS_EPI_6.0.1.PvUserSrcMethod). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz and 0.2 seconds. 
+
+To change the spin-lock frequency, calculate the flip angle for the SL pulse using the equation:
+
+$$ \theta = \gamma B_{SL} TSL = \omega_{SL} TSL $$
+
+for $\omega_{SL} = 40 Hz$ and $TSL = 0.2 s$, the flip angle is $8^{\circ}$.
+
+The SIRS pulse is written as: 
+
+1. $90^\circ$ hard pulse with 'calculated' shape. The calculated shape uses the 'conventional' Shiner Le Roux algorithm,
+1. 5 $ms$ delay- $40 Hz$ SL pulse with rectangular shape ($8^{\circ}$ flip angle),
+1. 5 $ms$ delay,
+1. $90^\circ$ hard pulse with 'calculated' shape,
+1. delay ((SliceSpoilGradDur - riseTime)/1000.0),
+1. gradient spoiler, 
+1. EPI.
+
+# Version 2
 
 ## Pulse sequence version 2
 
