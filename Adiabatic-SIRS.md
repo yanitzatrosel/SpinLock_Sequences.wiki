@@ -17,7 +17,8 @@ for $\omega_{SL} = 40 Hz$ and $TSL = 0.2 s$, the flip angle is $8^{\circ}$.
 The SIRS pulse is written as:
 
 1. $90^\circ$ adiabatic pulse with 'calculated' shape, with the algorithm 'AfpDown'. The 'AfpDown' algorithm is adiabatic with sweep frequency from high to low,
-1. 5 $ms$ delay- $40 Hz$ SL pulse with rectangular shape ($8^{\circ}$ flip angle),
+1. 5 $ms$ delay
+1. $40 Hz$ SL pulse with rectangular shape ($8^{\circ}$ flip angle),
 1. 5 $ms$ delay,
 1. $90^\circ$ adiabatic pulse with 'calculated' shape, with the algorithm 'AfpDown',
 1. delay ((SliceSpoilGradDur - riseTime)/1000.0),
