@@ -66,3 +66,6 @@ The SIRS pulse is written as:
 
 ### SIRS measured with TSL at 1 second
 
+![10-3-SIRS40Hz](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/33678bbf-7d24-4646-b077-0482217e49fc)
+
+
