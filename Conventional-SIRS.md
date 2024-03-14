@@ -70,10 +70,12 @@ The SIRS pulse is written as:
 
 ### Comparison EPI and SIRS
 
+**Sample: Water**
 ![Water_ImageSize](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/8aeff183-221a-43aa-a4bf-1e7475388ace)
 
 ![Water_TSL](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/7bdb377a-a686-40e3-9d83-d7bcd712da8f)
 
+**Sample: Bruker blue phantom**
 
 
 
