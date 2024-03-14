@@ -68,4 +68,13 @@ The SIRS pulse is written as:
 
 ![10-3-SIRS40Hz](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/33678bbf-7d24-4646-b077-0482217e49fc)
 
+### Comparison EPI and SIRS
+
+![Water_ImageSize](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/8aeff183-221a-43aa-a4bf-1e7475388ace)
+
+![Water_TSL](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/7bdb377a-a686-40e3-9d83-d7bcd712da8f)
+
+
+
+
 
