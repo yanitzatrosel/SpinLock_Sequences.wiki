@@ -77,6 +77,9 @@ The SIRS pulse is written as:
 
 **Sample: Bruker blue phantom**
 
+![BluePhantom-ImageSize](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/76b334be-a34f-4ea8-b34b-1b97df36cb4f)
+
+![BluePhantom-TSL](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/22e9cd61-7d60-476c-8077-fffc71714601)
 
 
 
