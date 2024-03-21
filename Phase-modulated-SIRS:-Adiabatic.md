@@ -8,7 +8,7 @@
 
 ## Source Bruker code
 
-For the source Bruker code click [here](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/blob/d09088b18e28a965cd95ebd1ffdfab9e0133cb94/ytSIRS_180AdiabPhMod_6.0.1.PvUserSrcMethod). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz and 0.2 seconds. 
+For the source Bruker code click [here](https://drive.google.com/file/d/1vMj0rzouSennl0JR_wsVf4YC8_nxHzZk/view?usp=share_link). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz and 0.2 seconds. 
 
 To change the spin-lock frequency, calculate the flip angle for the SL pulse using the equation:
 
@@ -48,7 +48,7 @@ The SIRS pulse is written as:
 
 ## Source Bruker code
 
-For the source Bruker code click [here](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/blob/d09088b18e28a965cd95ebd1ffdfab9e0133cb94/ytSIRS_180Adiab2PhM_6.0.1.PvUserSrcMethod). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz and 0.2 seconds. 
+For the source Bruker code click [here](https://drive.google.com/file/d/1orvuUDr_jJiBGyfy9r_p1-cQ9LIib78K/view?usp=share_link). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz and 0.2 seconds. 
 
 To change the spin-lock frequency, calculate the flip angle for the SL pulse using the equation:
 
