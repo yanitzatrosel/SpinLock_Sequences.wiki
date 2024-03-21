@@ -17,7 +17,7 @@ A simulation for the magnetization vector during the SL sequence is shown below.
 
 ## Source Bruker code
 
-For the source Bruker code click [here](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/blob/d09088b18e28a965cd95ebd1ffdfab9e0133cb94/ytSIRS_EPI_6.0.1.PvUserSrcMethod). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz and 0.2 seconds. 
+For the source Bruker code click [here](https://drive.google.com/file/d/10nZqmZ7jmx_JrB-4gV8mGuLT42Ebr-pe/view?usp=share_link). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz and 0.2 seconds. 
 
 To change the spin-lock frequency, calculate the flip angle for the SL pulse using the equation:
 
