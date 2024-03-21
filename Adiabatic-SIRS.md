@@ -2,11 +2,12 @@
 
 The adiabatic Stimulus-Induced Rotary Saturation (SIRS) pulse sequence is formed by a $90_{x}$ adiabatic pulse that goes from high frequency to lower frequency (also known as AHP or Adiabatic half-passage), followed by a spin-lock ($SL_y$) rectangular pulse with a spin-lock duration (TSL), then another $90_{-x}$ adiabatic AHP pulse to bring back the magnetization vector. The preparation SL sequence finish with a gradient crusher, and followed by an EPI sequence as shown in figure below. 
 
-![SIRSAdiab-PulseSequence](https://drive.google.com/file/d/1VykhnR2hrFxP5XY64_MomDeXxdHUWo7_/view?usp=share_link)
+![SIRSAdiab-PulseSequence](https://github.com/yanitzatrosel/SpinLock_Sequences/assets/141436347/b362af57-22a3-441e-9086-becb4c8825c9)
+
 
 ## Source Bruker code
 
-For the source Bruker code click [here](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/blob/d09088b18e28a965cd95ebd1ffdfab9e0133cb94/ytSIRS_Adiab40Hz_6.0.1.PvUserSrcMethod). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz and 0.2 seconds. 
+For the source Bruker code click [here](https://drive.google.com/file/d/1VykhnR2hrFxP5XY64_MomDeXxdHUWo7_/view?usp=share_link). The code was written in Paravision 6.0.1. The rectangular spin-lock was set at 40 Hz and 0.2 seconds. 
 
 To change the spin-lock frequency, calculate the flip angle for the SL pulse using the equation:
 
