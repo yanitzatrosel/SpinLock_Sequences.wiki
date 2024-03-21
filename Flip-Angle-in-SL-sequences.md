@@ -24,9 +24,9 @@ $$ \theta = \gamma B_1 t_{SL} 360^{\circ}/cycle $$
 
 With previous parameters,
 
-$$ \theta = 2880 ^{\circ} $$.
+$$ \theta = 2880 ^{\circ} $$
 
-However, **this result is NOT reasonable for the sequence**. 
+However, **this result is NOT possible for the Bruker sequence**. 
 
 ## References
 
