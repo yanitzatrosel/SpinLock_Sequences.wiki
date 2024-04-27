@@ -81,7 +81,7 @@ The SIRS pulse is written as:
 
 ![BluePhantom-TSL](https://github.com/yanitzatrosel/SpinLock_BlochSimulation/assets/141436347/22e9cd61-7d60-476c-8077-fffc71714601)
 
-#Antenna dipole phantom
+# Antenna dipole phantom
 
 ![Comp-5V-63 4mA](https://github.com/yanitzatrosel/SpinLock_Sequences/assets/141436347/7cd0be3a-576a-4bab-a88c-5a72daa8b5ec)
 Figure. Comparison of EPI and SIRS with function generator off or on. The frequency was setup at 40 Hz. The sine signal had a 5 V amplitude peak-to-peak and 63.4 mA. 
