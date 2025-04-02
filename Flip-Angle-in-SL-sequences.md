@@ -26,7 +26,6 @@ With previous parameters,
 
 $$ \theta = 2880 ^{\circ} $$
 
-However, **this result is NOT possible for the Bruker sequence**. 
 
 ## References
 
